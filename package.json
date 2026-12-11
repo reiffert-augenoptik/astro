@@ -17,7 +17,7 @@
     "astro": "5.18.0",
     "astro-icon": "1.2.0",
     "nanostores": "1.5.5",
-    "simple-parallax-js": "7.0.0"
+    "simple-parallax-js": "8.0.1"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
